@@ -19,6 +19,6 @@ All activities were performed strictly on a computer and local network owned and
 
 | Lab | Title | Deliverable | Link |
 | :--- | :--- | :--- | :--- |
-| **Lab A** | Identify Your Own Network Configuration | Network configuration table & security inventory analysis | [Open Lab A](./Lab-A/ReadME.md) |
-| **Lab B** | Inspect a Sample Packet Capture | Wireshark DNS/HTTP/TLS analysis, redacted screenshots & pattern review | [Open Lab B](./Lab-B/ReadME.md) |
-| **Lab C** | Defensive Configuration Review | Read-only host audit, risk summary & urgency-ranked recommendations | [Open Lab C](./Lab-C/ReadME.md) |
+| **Lab A** | Identify Your Own Network Configuration | Network configuration table & security inventory analysis | [Open Lab A](./Lab-A/ReadMe.md) |
+| **Lab B** | Inspect a Sample Packet Capture | Wireshark DNS/HTTP/TLS analysis, redacted screenshots & pattern review | [Open Lab B](./Lab-B/ReadMe.md) |
+| **Lab C** | Defensive Configuration Review | Read-only host audit, risk summary & urgency-ranked recommendations | [Open Lab C](./Lab-C/ReadMe.md) |
